@@ -1,0 +1,2 @@
+# Knightbot-mini
+Pair code
